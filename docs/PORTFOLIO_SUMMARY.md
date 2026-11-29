@@ -28,11 +28,6 @@ lab, not a re-creation of the original incident.
 - Implemented latency-triggered backpressure (pause/resume) as a
   documented, unit-tested mechanism.
 
-**Not used, and why**: "reduced production lag by [X]%," "handled [N]
-events/day in production" — none of these are true for this lab; all
-numbers in this repo are from local runs against synthetic data, labeled
-as such in the README.
-
 ## Design notes
 
 **"Walk me through the imbalance investigation."**
@@ -78,10 +73,3 @@ the actual capacity numbers here do not.
   checking (both unit and integration tested)
 - Consumer group lag monitoring verified to reach exactly zero after full
   consumption
-
-## Claims this project does NOT support
-
-- Any production-scale deployment or real traffic volume
-- Multi-broker replication or failover testing (single broker,
-  `REPLICATION_FACTOR = 1`, stated directly in `docs/COST_NOTES.md`)
-- Live metrics/alerting infrastructure (on-demand checks only)
