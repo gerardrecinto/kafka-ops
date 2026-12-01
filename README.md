@@ -1,5 +1,7 @@
 # kafka-ops-lab
 
+**Live site:** [https://gerardrecinto.github.io/kafka-ops/](https://gerardrecinto.github.io/kafka-ops/)
+
 A production-style Kafka event-processing system built to demonstrate
 hands-on operational depth: partition design, idempotent consumers with a
 Redis fast-path in front of a Postgres source of truth, retry/DLQ topics,
